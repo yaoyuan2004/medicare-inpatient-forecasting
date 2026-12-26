@@ -1,0 +1,57 @@
+[
+  {
+    "year": 2014,
+    "url": "https://data.cms.gov/sites/default/files/2023-05/8938c5bd-da0f-4810-b696-cdad9a6b7ed8/MUP_IHP_RY23_P03_V10_DY14_GEO.CSV",
+    "sha256": "4905b2c1ae6b2ff991b92d5920d284b449cc83862e28612ef9497fcd368b4561"
+  },
+  {
+    "year": 2015,
+    "url": "https://data.cms.gov/sites/default/files/2023-05/b3cb61a4-7b3f-4508-ba0c-a3ffe3a1001e/MUP_IHP_RY23_P03_V10_DY15_GEO.CSV",
+    "sha256": "58f91537542d9db9c0d3c96eb09bc94d705dba7ccd8920fb9694255297f1d469"
+  },
+  {
+    "year": 2016,
+    "url": "https://data.cms.gov/sites/default/files/2023-05/37a92da8-fe11-4f52-b96c-04211cfafb2a/MUP_IHP_RY23_P03_V10_DY16_GEO.CSV",
+    "sha256": "2f4732569bf69e6531091956a831764b3041139d40c1c3c7bda8faa2402b7b5b"
+  },
+  {
+    "year": 2017,
+    "url": "https://data.cms.gov/sites/default/files/2023-05/997006a4-cc2b-48ed-8b59-4c7ed6d2833f/MUP_IHP_RY23_P03_V10_DY17_GEO.CSV",
+    "sha256": "49c4bde3f849be23366244a8cad5938f5821bb6e789143f4259b407557cce22c"
+  },
+  {
+    "year": 2018,
+    "url": "https://data.cms.gov/sites/default/files/2023-05/9c685ed4-a63c-4d22-9027-f225ce631c56/MUP_IHP_RY23_P03_V10_DY18_GEO.CSV",
+    "sha256": "4b1e3c432a50982965d53d6416d8cd44e65acce4c09924c88431c57dda57e30c"
+  },
+  {
+    "year": 2019,
+    "url": "https://data.cms.gov/sites/default/files/2023-05/f07177de-e932-4b1a-a754-eac7bdfc4b28/MUP_IHP_RY23_P03_V10_DY19_GEO.CSV",
+    "sha256": "95e18e101c524ce1ffb905183e8e8e7f34111908c4b3c89c5df493b6f40211b8"
+  },
+  {
+    "year": 2020,
+    "url": "https://data.cms.gov/sites/default/files/2023-05/ef9ecf4c-ad7c-4112-881e-ccb9a83acb1c/MUP_IHP_RY23_P03_V10_DY20_GEO.CSV",
+    "sha256": "ddf4d5aaf5f22a4c6859b32757d381020aa8ec13a5cbb8ca77e0af21cb28c683"
+  },
+  {
+    "year": 2021,
+    "url": "https://data.cms.gov/sites/default/files/2023-05/ee35f629-d386-426e-b51e-70451cf896d2/MUP_IHP_RY23_P03_V10_DY21_GEO.CSV",
+    "sha256": "ea8aa2f23b23a11d5b286c63897b2e10fe498ee734f509ce63a3ecc536c3ca0a"
+  },
+  {
+    "year": 2022,
+    "url": "https://data.cms.gov/sites/default/files/2024-05/a9f5e5e4-b214-4a3f-97f6-b4f3d7e34cfa/MUP_INP_RY24_P03_V10_DY22_Geo.CSV",
+    "sha256": "f5960b3a96699e7b24e9b2c0f04d04b9170a0d27a6db3bbf1d969e15456c280a"
+  },
+  {
+    "year": 2023,
+    "url": "https://data.cms.gov/sites/default/files/2025-05/e76f04f1-58da-450e-9f2f-129223992821/MUP_INP_RY25_P03_V10_DY23_Geo.CSV",
+    "sha256": "f03afdcd099b58b1e5dcdac388d6bcbe02714a0b24ffdb7d6fd5753e0bf42102"
+  },
+  {
+    "year": 2024,
+    "url": "https://data.cms.gov/sites/default/files/2026-04/4517a6a1-adeb-4345-9f3d-a95391a470db/MUP_INP_RY26_P03_V10_DY24_Geo.CSV",
+    "sha256": "5a969e72a231f70f8087cf8f3efce329369c02d9069ddfbe2765122fb5411728"
+  }
+]
